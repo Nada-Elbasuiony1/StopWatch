@@ -1,0 +1,44 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+:root{
+    --main-color:#f92672;
+    --bg-color:#f0f0f0;
+}
+body{
+    background-color: var(--bg-color);
+    width:100%;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:60px;
+}
+#timer{
+    color:var(--main-color);
+    font-size:50px;
+    font-weight:700;
+    letter-spacing:4px;
+}
+button{
+    background-color: #f92672;
+    color:white;
+    border:none;
+    outline:none;
+    padding:12px 35px;
+    border-radius: 25px;
+    font-size:28px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: all 0.3s ease;
+    margin-right:30px;
+}
+button:hover{
+    opacity: 0.8;
+}
+.active{
+    opacity: 0.4;
+}
